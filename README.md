@@ -2,8 +2,6 @@
 
 一只冷脸、爱被夸，偶尔会 werwerwerwer 的桌面小拉。
 
-以 George Russell 赛车元素和暹罗厘普比格犬二创形象为灵感，陪你工作、学习，也陪你关注比赛。
-
 ## 下载与使用
 
 **推荐下载** · [GitHub Releases](https://github.com/Lena0509/george-beagle-releases/releases)
